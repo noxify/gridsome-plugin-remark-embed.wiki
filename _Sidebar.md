@@ -1,4 +1,4 @@
 - Home
 - Configuration
 - Providers
-- Providers: Youtube
+  - Youtube
